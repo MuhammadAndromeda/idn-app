@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "662216428377",
+    "firebase_url": "https://attendanceapp-2fd23-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "attendanceapp-2fd23",
+    "storage_bucket": "attendanceapp-2fd23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662216428377:android:db96eb447d3e5776ffda48",
+        "android_client_info": {
+          "package_name": "com.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-HDAjinB14x4qaEwlFnOWBfteppyV1pk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662216428377:android:9f394126afbd78c4ffda48",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-HDAjinB14x4qaEwlFnOWBfteppyV1pk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
